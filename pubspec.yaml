@@ -1,0 +1,45 @@
+name: fajr_qr_alarm
+description: A personal Fajr alarm that stops after scanning a registered QR code.
+publish_to: "none"
+
+version: 1.0.1+2
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  alarm:
+    git:
+      url: https://github.com/gdelataillade/alarm.git
+      ref: main
+
+  mobile_scanner: ^7.2.0
+  permission_handler: ^12.0.3
+  shared_preferences: ^2.5.5
+
+  adhan_dart: ^2.0.1
+  geolocator: ^14.0.3
+  table_calendar: ^3.2.0
+  flutter_secure_storage: ^10.3.1
+  pedometer: ^4.2.0
+  intl: ^0.20.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 24
+
+flutter:
+  uses-material-design: true
